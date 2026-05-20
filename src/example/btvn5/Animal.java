@@ -10,7 +10,7 @@ public class Animal {
     }
 
     public void  showInfo(){
-        System.out.println("Name" + name + "age" + age);
+        System.out.println("Name " + name + " age " + age);
     }
     public  void  makeSound(){
         System.out.println("Some generic animal sound");
